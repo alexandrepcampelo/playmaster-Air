@@ -2300,6 +2300,26 @@ window.addEventListener("playmaster:playlist-updated",sync);
 window.addEventListener("resize",sync);
 })();
 </script>
-</body></html>
 
-[executed on device: srv1897630 (190ebeb7-3376-47a9-b0a0-6ad5708ecf08)]
+<style id="air-mini-players-3d-final">
+/* Relevo 3D final dos botões dos Mini Players; não altera dimensões nem cores. */
+#screen .air-mini-actions button,
+#screen .air-floating-deck-instance .air-mini-actions button,
+#screen .right .soundboard.air-players-active .air-mini-actions button {
+  box-shadow: inset 0 2px 2px rgba(255,255,255,.38),
+              inset 0 -3px 4px rgba(0,0,0,.42),
+              0 3px 5px rgba(0,0,0,.58) !important;
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,.35)) !important;
+  transition: box-shadow .12s ease, filter .12s ease, transform .12s ease !important;
+}
+#screen .air-mini-actions button:active,
+#screen .air-floating-deck-instance .air-mini-actions button:active,
+#screen .right .soundboard.air-players-active .air-mini-actions button:active {
+  box-shadow: inset 0 3px 5px rgba(0,0,0,.48),
+              inset 0 -1px 1px rgba(255,255,255,.22),
+              0 1px 2px rgba(0,0,0,.45) !important;
+  filter: none !important;
+  transform: translateY(1px) !important;
+}
+</style>
+</body></html>
