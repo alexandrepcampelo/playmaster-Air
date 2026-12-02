@@ -1,4 +1,4 @@
-const CACHE_NAME="playmaster-air-shell-v462";
+const CACHE_NAME="playmaster-air-shell-v463";
 const APP_SHELL=["/","/index.html","/manifest.webmanifest","/playmaster-logo.png.png","/air-local-catalog.js?v=1","/air-integration.js?v=426","/botoneira.js?v=63","/carimbo.js?v=123"];
 self.addEventListener("install",event=>{
   event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_SHELL)).then(()=>self.skipWaiting()));
