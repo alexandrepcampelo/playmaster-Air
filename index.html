@@ -1436,6 +1436,10 @@ grid-template-columns:repeat(8,minmax(0,1fr))!important;
 .air-mini-progress{width:100%;height:9px;accent-color:#00d830}
 .air-mini-actions{display:flex;justify-content:space-around;gap:5px}
 .air-mini-actions button{flex:1;min-width:0;border:1px solid #5b9bce;border-radius:5px;color:white;background:#0860b5;font-size:18px;padding:5px 0}
+/* Acabamento 3D dos botões dos Mini Players: preserva integralmente as cores existentes. */
+.air-mini-actions button{box-shadow:inset 0 1px 2px #ffffff55,inset 0 -3px 4px #0005,0 2px 3px #0009; text-shadow:0 1px 1px #0008; transition:box-shadow .12s ease,transform .12s ease;}
+.air-mini-actions button:hover{box-shadow:inset 0 1px 2px #ffffff66,inset 0 -3px 4px #0005,0 3px 5px #000a;}
+.air-mini-actions button:active{transform:translateY(1px);box-shadow:inset 0 2px 4px #0008,inset 0 -1px 1px #ffffff33,0 1px 1px #0008;}
 .air-mini-actions button[data-act="play"]{background:#008b24}
 .air-mini-actions button[data-act="fade"]{background:#bb1835}
 .air-mini-actions button[data-act="loop"]{background:#c76308}
