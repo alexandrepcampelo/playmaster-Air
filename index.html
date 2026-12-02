@@ -738,7 +738,7 @@ body:has(#airStandaloneBoard.is-open) #airStandaloneBoard .air-board-layout>.air
 #airStandaloneBoard .air-board-close{margin-left:auto;background:#b51736;color:#fff;border:1px solid #e64d67;border-radius:4px;width:27px;height:27px;font-size:19px;cursor:pointer;line-height:1}
 #airStandaloneBoard .soundboard{display:flex!important;flex-direction:column!important;gap:5px!important;flex:1;min-height:0;padding:0!important;background:transparent!important;border:0!important}
 #airStandaloneBoard .soundboard .route-tabs{display:none!important}
-#airStandaloneBoard .soundboard .keys{order:0!important;display:grid!important;grid-template-columns:repeat(8,minmax(0,1fr))!important;grid-template-rows:repeat(6,minmax(0,1fr))!important;gap:5px!important;flex:1 1 auto!important;min-height:0!important}
+#airStandaloneBoard .soundboard .keys{order:0!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:repeat(7,minmax(0,1fr))!important;gap:5px!important;flex:1 1 auto!important;min-height:0!important}
 #airStandaloneBoard .soundboard .key{min-height:0!important;overflow:hidden}
 #airStandaloneBoard .soundboard .profile-row{order:1!important;display:flex!important;align-items:center;gap:7px;height:40px!important;flex:0 0 40px!important;margin:0!important;padding:3px!important}
 #airStandaloneBoard .soundboard .profile-row label{white-space:nowrap}
@@ -751,7 +751,7 @@ body:has(#airStandaloneBoard.is-open) #airStandaloneBoard .air-board-layout>.air
 #airStandaloneBoard .soundboard .key.is-empty{cursor:pointer!important}
 /* Botões ainda não preenchidos permanecem funcionais, porém invisíveis. */
 #airStandaloneBoard .soundboard .keys .key.is-empty{background:transparent!important;border:0!important;box-shadow:none!important;color:transparent!important;opacity:0!important}
-#airStandaloneBoard .soundboard .keys{grid-template-rows:repeat(6,minmax(0,1fr))!important}
+#airStandaloneBoard .soundboard .keys{grid-template-rows:repeat(7,minmax(0,1fr))!important}
 /* Espaçamento compacto aprovado entre os botões. */
 #airStandaloneBoard .soundboard .keys{gap:3px!important}
 
@@ -892,7 +892,7 @@ body:has(#airStandaloneBoard.is-open) #airStandaloneBoard .air-board-layout>.air
  body:has(.air-color-dialog:not([hidden])) #airStandaloneBoard .air-board-layout{justify-content:flex-start!important;gap:1vw!important}
  body:has(.air-color-dialog:not([hidden])) #airStandaloneBoard .air-board-layout>.air-board-window{width:57vw!important;max-width:57vw!important;flex:0 0 57vw!important;margin:0!important}
  body:has(#airStandaloneBoard.is-open) .air-color-dialog:not([hidden]){position:fixed!important;left:auto!important;right:1.5vw!important;top:50%!important;transform:translateY(-50%)!important;width:38vw!important;max-width:38vw!important;height:74dvh!important;max-height:74dvh!important;box-sizing:border-box!important;overflow-y:auto!important}
- #airStandaloneBoard .air-board-window .keys{grid-template-columns:repeat(8,minmax(0,1fr))!important;min-width:0!important}
+ #airStandaloneBoard .air-board-window .keys{grid-template-columns:repeat(4,minmax(0,1fr))!important;min-width:0!important}
  #airStandaloneBoard .air-board-window .key{min-width:0!important;overflow:hidden!important}
  #airStandaloneBoard .air-board-bottom{min-width:0!important}
 }
@@ -1166,7 +1166,7 @@ const hide=()=>{setEditing(false);win.removeAttribute("style");catalog.removeAtt
 
 #screen .soundboard .botoneira-tabs{height:20px!important;min-height:20px!important;gap:3px!important}
 #screen .soundboard .botoneira-tabs>div{height:20px!important;padding:1px!important;font-size:9px!important;line-height:1!important}
-#screen .soundboard .keys{grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:repeat(6,minmax(0,1fr))!important;grid-auto-rows:unset!important;align-content:stretch!important;align-items:stretch!important;gap:4px!important;min-height:0!important;flex:1 1 auto!important}
+#screen .soundboard .keys{grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:repeat(7,minmax(0,1fr))!important;grid-auto-rows:unset!important;align-content:stretch!important;align-items:stretch!important;gap:4px!important;min-height:0!important;flex:1 1 auto!important}
 #screen .soundboard .key.is-assigned,#screen .soundboard .key.is-empty{min-height:0!important}
 #screen .soundboard .key.is-empty{display:grid!important;place-items:center;background:#0d2132!important;border:1px dashed #294b62!important;box-shadow:inset 0 0 12px #06132199!important;cursor:default}
 #screen .soundboard .soundfoot{height:35px!important;min-height:35px!important;flex:0 0 35px!important;margin-top:auto!important}
@@ -1416,7 +1416,7 @@ html body:not(.air-colors-side-by-side) #airStandaloneBoard.is-open:not(.is-edit
 width:100%!important;min-width:0!important;max-width:100%!important;
 }
 html body:not(.air-colors-side-by-side) #airStandaloneBoard.is-open:not(.is-editing) .air-board-window .soundboard .keys{
-grid-template-columns:repeat(8,minmax(0,1fr))!important;
+grid-template-columns:repeat(4,minmax(0,1fr))!important;
 }
 }
 </style>
