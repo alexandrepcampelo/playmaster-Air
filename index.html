@@ -2376,10 +2376,10 @@ window.addEventListener("resize",sync);
 </style>
 
 <style id="air-panel-headers-plus-2px">
-/* Aumenta somente 2 px nos cabeçalhos de Playlist, Catálogo e Botoneira. */
-#screen .section.playlist>.playhead{height:30px!important;min-height:30px!important}
-#screen .section#airCatalogSection>.tabs{height:32px!important;min-height:32px!important}
-#airStandaloneBoard .air-board-catalog-header{height:40px!important;min-height:40px!important}
-#airStandaloneBoard .air-board-header{height:40px!important;min-height:40px!important}
+/* Altura aplicada de forma explícita, sem depender do conteúdo interno. */
+#screen .section.playlist>.playhead{box-sizing:border-box!important;height:30px!important;min-height:30px!important;max-height:30px!important;flex:0 0 30px!important}
+#screen .section#airCatalogSection>.tabs{box-sizing:border-box!important;height:32px!important;min-height:32px!important;max-height:32px!important;flex:0 0 32px!important}
+#airStandaloneBoard .air-board-header,
+#airStandaloneBoard .air-board-catalog-header{box-sizing:border-box!important;height:40px!important;min-height:40px!important;max-height:40px!important;flex:0 0 40px!important}
 </style>
 </body></html>
