@@ -909,6 +909,7 @@ const layout=document.createElement("div");layout.className="air-board-layout";
 const catalog=document.createElement("section");catalog.className="air-board-catalog";catalog.innerHTML='<div class="air-board-catalog-header"><strong>📁 Catálogo</strong><button type="button" class="air-board-catalog-close" aria-label="Fechar catálogo">×</button></div><div class="air-board-catalog-content"><nav class="air-board-catalog-categories"></nav><div class="air-board-catalog-list"></div></div><input class="air-board-catalog-search" placeholder="Buscar no catálogo..." aria-label="Buscar no catálogo">';
 layout.append(win,catalog);overlay.append(layout);document.body.append(overlay);
 const categoryNav=catalog.querySelector(".air-board-catalog-categories"),fileList=catalog.querySelector(".air-board-catalog-list"),catalogSearch=catalog.querySelector(".air-board-catalog-search");
+fileList.before(catalogSearch); // busca fica no topo da coluna de áudios, à direita das pastas
 const categories=["Vinhetas","Músicas","Comerciais","Chamadas","Trilhas","Intercons","Locução","Voice Track","Hora Certa","Temperatura","Jornalismo","Testemunhal","Rabicho","Outros"];
 let currentCategory="Vinhetas",catalogFiles=[],targetSlot=null,editing=false,requestId=0;
 const categoryColors={"Músicas":"#159cf2","Comerciais":"#f20c55","Vinhetas":"#ffd61c","Trilhas":"#8038e8","Chamadas":"#ff6b1c","Intercons":"#0aaa70","Locução":"#f20c75","Voice Track":"#43d98d","Hora Certa":"#11bdc7","Temperatura":"#d5b000","Jornalismo":"#11bdc7","Outros":"#a8adb5"};
@@ -2322,4 +2323,55 @@ window.addEventListener("resize",sync);
   transform: translateY(1px) !important;
 }
 </style>
-<style id="playlist-catalog-row-height-50px">#screen .playlist-list>.playlist-row{height:50px!important;min-height:50px!important;max-height:50px!important;flex:0 0 50px!important}#screen .section .air-catalog-files>.air-catalog-row{height:50px!important;min-height:50px!important;max-height:50px!important;box-sizing:border-box!important}</style></body></html>
+<style id="playlist-catalog-row-height-50px">#screen .playlist-list>.playlist-row{height:50px!important;min-height:50px!important;max-height:50px!important;flex:0 0 50px!important}#screen .section .air-catalog-files>.air-catalog-row{height:50px!important;min-height:50px!important;max-height:50px!important;box-sizing:border-box!important}</style>
+<style id="air-catalog-left-folders-right-files">
+/* Catálogo: pastas estreitas à esquerda; busca e áudios empilhados à direita. */
+#airStandaloneBoard .air-board-catalog-content{
+  display:grid!important;
+  grid-template-columns:90px minmax(0,1fr)!important;
+  grid-template-rows:38px minmax(0,1fr)!important;
+  grid-template-areas:"folders search" "folders files"!important;
+  gap:5px!important;
+  flex:1 1 auto!important;
+  min-width:0!important;
+  min-height:0!important;
+  overflow:hidden!important;
+}
+#airStandaloneBoard .air-board-catalog-categories{
+  grid-area:folders!important;
+  width:100%!important;
+  height:100%!important;
+  min-width:0!important;
+  min-height:0!important;
+  overflow-y:auto!important;
+  overflow-x:hidden!important;
+  overscroll-behavior:contain!important;
+  -webkit-overflow-scrolling:touch!important;
+}
+#airStandaloneBoard .air-board-catalog-search{
+  grid-area:search!important;
+  width:100%!important;
+  height:35px!important;
+  min-width:0!important;
+  margin:0!important;
+  box-sizing:border-box!important;
+}
+#airStandaloneBoard .air-board-catalog-list{
+  grid-area:files!important;
+  width:100%!important;
+  height:100%!important;
+  min-width:0!important;
+  min-height:0!important;
+  overflow-y:auto!important;
+  overflow-x:hidden!important;
+  overscroll-behavior:contain!important;
+  -webkit-overflow-scrolling:touch!important;
+}
+@media(max-width:849px){
+  #airStandaloneBoard .air-board-catalog-content{
+    grid-template-columns:90px minmax(0,1fr)!important;
+    grid-template-rows:38px minmax(0,1fr)!important;
+  }
+}
+</style>
+</body></html>
