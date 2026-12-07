@@ -1,4 +1,4 @@
-name: PlayMaster Air - validar e publicar
+name: PlayMaster Air - validar e liberar publicação
 
 on:
   push:
@@ -62,5 +62,5 @@ jobs:
           node --check botoneira.js
           node --check carimbo.js
 
-  # Publicação no VPS antigo desativada: o destino atual do Air é playmastersolutions.com.br/air.
-  # Manter somente a validação até o novo destino ser configurado explicitamente.
+  # O VPS monitora este workflow e publica somente o mesmo commit após conclusion=success.
+  # Destino: /var/www/playmaster-air (https://playmastersolutions.com.br/air/). A pasta /player é preservada.
